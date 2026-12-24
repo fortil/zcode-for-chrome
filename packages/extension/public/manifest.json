@@ -1,5 +1,6 @@
 {
   "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzKkbGGs2eOxAyfQarawKJjaY4ruhYqd3puaSLYiEjdPtbPIUC5a2GCAPPTobRhzoc/UoZlKJ4acaSAfg+mJ5YWl1BTNE5pag/pDQu/2Dpmj+CvpuWPB3CIrUbIffw2F1SzRYbs6bhiX4WtshAL2di+rz6vtMGAU6eLo2Mn0538ADMOgAJ7vCdiZQjJhwpQtmk7Aisf1p7yOWoInQGg4IaZRAkWi+4c20LYjMS0eyCIKc1DOHmJjQGl87xXjIk/kd5DsvIMGVLX7eDROUj/Prnxwnv21uhVdDehVJmx9CWIWAXDDaTXmw36bHgZu2g6VvGd6N0JsbXlFRcQhxEb5LnQIDAQAB",
   "name": "ZCode for Chrome",
   "version": "0.1.0",
   "background": {

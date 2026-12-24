@@ -1,0 +1,2 @@
+# Chrome extension public key pinned in manifest.json (not a secret)
+17884442f1c4ade9fcb0f21d0c0ded61a4427e61:packages/extension/public/manifest.json:generic-api-key:3

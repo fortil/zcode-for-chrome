@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "path": "../../agentes/own-antigravity-plugins/plugins",
+      "include_only": [
+        "navai-automation"
+      ]
+    }
+  ]
+}
